@@ -5,6 +5,7 @@
 package vistas.live;
 
 
+import config.Conexion;
 import dao.ApartadoDAO;
 import modelo.Apartado;
 import java.util.List;
@@ -30,6 +31,7 @@ public class FormVentasLiveUI extends javax.swing.JFrame {
         cargarTabla(1);
         cargarProductosCombo();
         this.setLocationRelativeTo(null);
+        setExtendedState(javax.swing.JFrame.MAXIMIZED_BOTH);
         this.setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
         this.addWindowListener(new java.awt.event.WindowAdapter() {
             @Override
@@ -195,10 +197,10 @@ IbITotalDisponibles.setText(String.valueOf(stockDisponible));
                 .addComponent(btnNuevoLive)
                 .addGap(18, 18, 18)
                 .addComponent(btnProgramarLive)
-                .addContainerGap(464, Short.MAX_VALUE))
+                .addContainerGap(484, Short.MAX_VALUE))
         );
 
-        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 230, 550));
+        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, 230, 570));
 
         jPanel2.setBackground(new java.awt.Color(204, 204, 204));
         jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
@@ -232,7 +234,7 @@ IbITotalDisponibles.setText(String.valueOf(stockDisponible));
                 .addContainerGap(20, Short.MAX_VALUE))
         );
 
-        jPanel2.add(jPanel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 10, 110, 70));
+        jPanel2.add(jPanel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 10, 110, 70));
 
         jPanel4.setBackground(new java.awt.Color(255, 255, 255));
 
@@ -263,7 +265,7 @@ IbITotalDisponibles.setText(String.valueOf(stockDisponible));
                 .addContainerGap(20, Short.MAX_VALUE))
         );
 
-        jPanel2.add(jPanel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 10, 120, 70));
+        jPanel2.add(jPanel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(330, 10, 120, 70));
 
         jPanel5.setBackground(new java.awt.Color(255, 255, 255));
 
@@ -294,7 +296,7 @@ IbITotalDisponibles.setText(String.valueOf(stockDisponible));
                 .addContainerGap(20, Short.MAX_VALUE))
         );
 
-        jPanel2.add(jPanel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(270, 10, -1, 70));
+        jPanel2.add(jPanel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(570, 10, -1, 70));
 
         jPanel6.setBackground(new java.awt.Color(255, 255, 255));
 
@@ -325,7 +327,7 @@ IbITotalDisponibles.setText(String.valueOf(stockDisponible));
                 .addContainerGap(20, Short.MAX_VALUE))
         );
 
-        jPanel2.add(jPanel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(390, 10, 110, 70));
+        jPanel2.add(jPanel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(830, 10, 110, 70));
 
         jPanel7.setBackground(new java.awt.Color(255, 255, 255));
 
@@ -396,32 +398,31 @@ IbITotalDisponibles.setText(String.valueOf(stockDisponible));
                 .addGroup(jPanel7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                     .addComponent(btnFinalizarLive)
                     .addGroup(jPanel7Layout.createSequentialGroup()
+                        .addComponent(btnApartar)
+                        .addGap(69, 69, 69)
+                        .addComponent(btnVender)
+                        .addGap(155, 155, 155))
+                    .addGroup(jPanel7Layout.createSequentialGroup()
                         .addGroup(jPanel7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(jPanel7Layout.createSequentialGroup()
-                                .addGroup(jPanel7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(jLabel2)
-                                    .addComponent(txtUsuarioStreaming, javax.swing.GroupLayout.PREFERRED_SIZE, 115, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addGroup(jPanel7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addGroup(jPanel7Layout.createSequentialGroup()
-                                        .addGap(49, 49, 49)
-                                        .addComponent(jLabel4))
-                                    .addGroup(jPanel7Layout.createSequentialGroup()
-                                        .addGap(41, 41, 41)
-                                        .addComponent(jComboBoxProductos, javax.swing.GroupLayout.PREFERRED_SIZE, 131, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                            .addGroup(jPanel7Layout.createSequentialGroup()
-                                .addComponent(btnApartar)
-                                .addGap(69, 69, 69)
-                                .addComponent(btnVender)))
+                            .addComponent(jLabel2)
+                            .addComponent(txtUsuarioStreaming, javax.swing.GroupLayout.PREFERRED_SIZE, 115, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(41, 41, 41)
                         .addGroup(jPanel7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(jPanel7Layout.createSequentialGroup()
-                                .addGap(53, 53, 53)
-                                .addComponent(jLabel6))
-                            .addGroup(jPanel7Layout.createSequentialGroup()
-                                .addGap(45, 45, 45)
-                                .addComponent(txtCantidad, javax.swing.GroupLayout.PREFERRED_SIZE, 110, javax.swing.GroupLayout.PREFERRED_SIZE)))))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 43, Short.MAX_VALUE)
-                .addComponent(jComboBoxMetodoPago, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(154, 154, 154))
+                            .addComponent(jComboBoxProductos, javax.swing.GroupLayout.PREFERRED_SIZE, 298, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel7Layout.createSequentialGroup()
+                                .addComponent(jLabel4)
+                                .addGap(91, 91, 91)))))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 248, Short.MAX_VALUE)
+                .addGroup(jPanel7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel7Layout.createSequentialGroup()
+                        .addComponent(jComboBoxMetodoPago, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(154, 154, 154))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel7Layout.createSequentialGroup()
+                        .addComponent(txtCantidad, javax.swing.GroupLayout.PREFERRED_SIZE, 110, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(183, 183, 183))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel7Layout.createSequentialGroup()
+                        .addComponent(jLabel6)
+                        .addGap(212, 212, 212))))
             .addGroup(jPanel7Layout.createSequentialGroup()
                 .addGap(23, 23, 23)
                 .addGroup(jPanel7Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -464,12 +465,12 @@ IbITotalDisponibles.setText(String.valueOf(stockDisponible));
                     .addComponent(btnCargarUltimo)
                     .addComponent(btnVerHistorial)
                     .addComponent(btnConfirmarApartado))
-                .addContainerGap(60, Short.MAX_VALUE))
+                .addContainerGap(140, Short.MAX_VALUE))
         );
 
-        jPanel2.add(jPanel7, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 90, 790, 470));
+        jPanel2.add(jPanel7, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 90, 1010, 550));
 
-        getContentPane().add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 10, 880, 580));
+        getContentPane().add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 10, 1050, 630));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -937,29 +938,34 @@ private void guardarRegistro(String estado) {
    
       
     private void cargarProductosCombo() {
-        // Limpiamos el combo por si acaso
-        jComboBoxProductos.removeAllItems();
-        
-        // Opción por defecto
-        jComboBoxProductos.addItem("-- Seleccione un producto --");
-        
-        // Lista de productos de ropa
-        String[] productosRopa = {
-            "600",
-            "599",
-            "598",
-            "597",
-            "596 ",
-            "595",
-            "594",
-            "593",
-            "593"
-        };
-        
-        // Agregar cada producto al ComboBox
-        for (String producto : productosRopa) {
-            jComboBoxProductos.addItem(producto);
+    jComboBoxProductos.removeAllItems();
+    jComboBoxProductos.addItem("Seleccione un producto --->");
+
+    String sql = "SELECT id_producto, codigo, nombre, stock_actual, precio_venta_sug " +
+                 "FROM productos " +
+                 "WHERE activo = 1 AND stock_actual > 0 " +
+                 "ORDER BY id_producto ASC";
+
+    try (Connection con = Conexion.obtenerConexion(); // Usa aquí el método que ya usas en el módulo
+         PreparedStatement ps = con.prepareStatement(sql);
+         ResultSet rs = ps.executeQuery()) {
+
+        while (rs.next()) {
+            int idProd = rs.getInt("id_producto");
+            String codigo = rs.getString("codigo");
+            String nombre = rs.getString("nombre");
+            int stock = rs.getInt("stock_actual");
+            double precio = rs.getDouble("precio_venta_sug");
+
+            // Formato: "1 | PRD-101-01 - Articulo Importado 1-1-1 (Stock: 11 | Bs 53.0)"
+            jComboBoxProductos.addItem(
+                idProd + " | " + codigo + " - " + nombre +
+                " (Stock: " + stock + " | Bs " + precio + ")"
+            );
         }
+
+    } catch (SQLException e) {
+        JOptionPane.showMessageDialog(this, "Error al cargar productos: " + e.getMessage());
     }
-    
+}
 }

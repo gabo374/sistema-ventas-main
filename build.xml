@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SistemasVentas-v2 — build.xml generado para NetBeans -->
+<project name="SistemasVentas-v2" default="default" basedir=".">
+    <description>Builds, tests, and runs the project SistemasVentas-v2.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
